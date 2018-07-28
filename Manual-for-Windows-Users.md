@@ -15,7 +15,7 @@ cudnn : 7.0.5 for cuda 9.0
     - https://www.anaconda.com/download/
 
 #### Make and activate virtual environment
-- Execute $ Anaconda Prompt $
+- Execute `Anaconda Prompt`
 - replace pg_travel with your favor name.
 ```
 conda create -y -n pg_travel python=3.6
