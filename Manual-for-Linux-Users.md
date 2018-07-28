@@ -1,6 +1,4 @@
-# Installation manual for Linux
-
-### Test environment 
+## 0. Test environment 
 ```
 OS: Ubuntu 16.04 / x86_64
 python version: 3.5.2
@@ -8,6 +6,8 @@ pytorch : 0.4.0
 cuda : 9.0
 cudnn : 7.0.5 for cuda 9.0
 ```
+
+## 1. Installation manual for Linux
 
 ### Download and install cuda & cudnn
 #### Link to the official homepage for cuda 9.0
@@ -46,3 +46,5 @@ pip3 install http://download.pytorch.org/whl/cu90/torch-0.4.0-cp36-cp36m-linux_x
 pip3 install torchvision
 ```
 Refer download manuals for other platforms from [the official homepage](https://pytorch.org/)
+
+## 2. User Manual
