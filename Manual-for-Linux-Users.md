@@ -53,3 +53,16 @@ pip3 install torchvision
 Refer installation manual for other platforms from [the pytorch official homepage](https://pytorch.org/)
 
 ## 2. User Manual
+### 2.1. Environment
+
+### 2.2. Train
+See arguments in main.py. You can change hyper parameters for the ppo algorithm, network architecture, etc.
+```
+python main.py
+```
+
+### 2.3. Tensorboard
+You can use tensorboardX just like tensorboard. See the details in the main.py. If you want to run tensorboardX, run this on terminal (tensorboardX automatically creates runs/ folder and saves logs in that folder).
+```
+tensorboard --logdir runs
+```
