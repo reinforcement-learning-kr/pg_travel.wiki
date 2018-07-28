@@ -14,7 +14,7 @@ cudnn : 7.0.5 for cuda 9.0
 https://developer.nvidia.com/cuda-90-download-archive?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1604&target_type=deblocal
 
 #### Link to the official homepage for cudnn 7.0.5
-You need the nvidia account to download cudnn
+You need Nvidia account for downloading cudnn
 
 https://developer.nvidia.com/rdp/cudnn-archive
 
