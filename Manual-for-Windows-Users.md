@@ -35,7 +35,7 @@ Note that the prerequisites other than tensorboardX are installed when installin
 git clone https://github.com/reinforcement-learning-kr/pg_travel
 pip install tensorboardX
 ```
-
+### 1.4. Install pytorch
 ### 1.4.1. Install pytorch for GPU users
 #### Download and install cuda & cudnn
 - Link to the official homepage for cuda 9.0
