@@ -49,11 +49,11 @@ Be careful not to leak.
 <br>
 
 <br>
-<Submit result>
+Submit result
 <img src="https://i.imgur.com/9st2L1n.png" width=500>
 
 <br>
-<E-mail from 'Roboti LLC Licensing'>
+E-mail from 'Roboti LLC Licensing'
 <img src="https://i.imgur.com/toOlmFN.png" width=500> 
 
 move `mjkey.txt` to `~/.mujoco/`
