@@ -17,13 +17,11 @@ python3 setup.py install
 
 MuJoCo-pro 150 version [download](https://www.roboti.us/download/mjpro150_linux.zip)
 
-then, Unzip `mjpro150_linux.zip` file to `~/.mujoco/mjpro150/` 
+then, Unzip `mjpro150_linux.zip` file to `$HOME/.mujoco/mjpro150/` 
 
 successful structure is below:
 
 ![](https://i.imgur.com/1KTwXNU.png)
-
-`$HOME/.mujoco/mjpro150/`, it will be OK.
 
 ### Setup Environment Variable
 
@@ -78,7 +76,7 @@ cd $HOME/.mujoco/mjpro150/bin
 $ git clone https://github.com/openai/mujoco-py.git
 $ cd mujoco-py
 $ pip3 install -r requirements.txt
-$ sudo python3 setup.py install
+$ python3 setup.py install
 ```
 
 
