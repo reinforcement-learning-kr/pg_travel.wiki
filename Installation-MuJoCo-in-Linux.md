@@ -25,6 +25,13 @@ successful structure is below:
 
 `$HOME/.mujoco/mjpro150/`, it will be OK.
 
+### Setup Environment Variable
+
+Write below command in `~/.bashrc` file
+```bash
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/.mujoco/mjpro150/bin
+```
+
 ### Get 30-day Trial license
 Obtain a computer id using the `getid` program [download](https://www.roboti.us/getid/getid_linux)
 
@@ -49,20 +56,22 @@ Be careful not to leak.
 <E-mail from 'Roboti LLC Licensing'>
 <img src="https://i.imgur.com/toOlmFN.png" width=500> 
 
-
-
 move `mjkey.txt` to `~/.mujoco/`
 
 like this:
 
 <img src="https://i.imgur.com/C3CBZQt.png" width=300> 
 
-But if you test whether succeed MuJoCo installation, 
-
+### Test Activation Key
 Copy `mjkey.txt` to ~/.mujoco/mjpro150/bin/ 
 
 `$ cp mjkey.txt ~/.mujoco/mjpro150/bin/`
 
+Execute below command:
+```bash
+cd $HOME/.mujoco/mjpro150/bin 
+./simulate
+```
 
 ### `mujoco_py` installation 
 ```bash
@@ -72,12 +81,7 @@ $ pip3 install -r requirements.txt
 $ sudo python3 setup.py install
 ```
 
-### Setup Environment Variable
 
-Write below command in `~/.bashrc` file
-```bash
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/.mujoco/mjpro150/bin
-```
 
 ### Install (so many) packages 
 ```bash
@@ -100,14 +104,6 @@ sudo apt install g++-7 -y
 alias gcc=‘gcc-7’
 alias cc=‘gcc-7'
 alias g++=‘g++-7’
-```
-
-
-### Test Activation Key
-Execute below command:
-```bash
-cd $HOME/.mujoco/mjpro150/bin 
-./simulate
 ```
 
 ### Test `mujoco-py`
