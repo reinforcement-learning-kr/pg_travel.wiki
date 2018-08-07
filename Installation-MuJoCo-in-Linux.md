@@ -37,20 +37,19 @@ Obtain the [Mujoco license](https://www.roboti.us/license.html) with the compute
 <img src="https://i.imgur.com/ukS2CTR.png" width=500> 
 
 <br>
-After successful submission, you get an e-mail from 'Roboti LLC Licensing' containing the license file 'mjkey.txt'
+After successful submission, you get an e-mail from 'Roboti LLC Licensing' containing the trial license file `mjkey.txt`.
+Be careful not to leak.
 <br>
 
 <br>
-Submit result 
-<br>
+<Submit result>
 <img src="https://i.imgur.com/9st2L1n.png" width=500>
 
 <br>
-e-mail from 'Roboti LLC Licensing'
-<br>
+<E-mail from 'Roboti LLC Licensing'>
 <img src="https://i.imgur.com/toOlmFN.png" width=500> 
 
-In e-mail, `mjkey.txt` file is your trial license file. Be careful.
+
 
 move `mjkey.txt` to `~/.mujoco/`
 
