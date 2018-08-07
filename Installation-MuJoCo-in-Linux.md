@@ -26,7 +26,7 @@ successful structure is below:
 `$HOME/.mujoco/mjpro150/`, it will be OK.
 
 ### Get 30-day Trial license
-Obtain the computer id using the `getid` program [download](https://www.roboti.us/getid/getid_linux)
+Obtain a computer id using the `getid` program [download](https://www.roboti.us/getid/getid_linux)
 
 Execution screen of `getid`:
 
