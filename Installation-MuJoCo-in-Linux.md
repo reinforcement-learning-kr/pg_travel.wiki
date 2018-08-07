@@ -41,7 +41,7 @@ Execution screen of `getid`:
 
 Obtain the [Mujoco license](https://www.roboti.us/license.html) with the computer id
 
-<img src="https://i.imgur.com/ukS2CTR.png" width=500> 
+<img src="https://i.imgur.com/wXFcRUv.png" width=500> 
 
 <br>
 After successful submission, you get an e-mail from 'Roboti LLC Licensing' containing the trial license file `mjkey.txt`.
