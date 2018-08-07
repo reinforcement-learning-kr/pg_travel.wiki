@@ -26,13 +26,13 @@ successful structure is below:
 `$HOME/.mujoco/mjpro150/`, it will be OK.
 
 ### Get 30-day Trial license
-For get your device-ID, `getid` program [download](https://www.roboti.us/getid/getid_linux)
+Obtain the computer id using the `getid` program [download](https://www.roboti.us/getid/getid_linux)
 
 Execution screen of `getid`:
 
 <img src="https://i.imgur.com/dy3V2fU.png" width=500>
 
-Copy your device ID( sorry, i forgot to capture screen when worked in Linux)
+Obtain the [Mujoco license](https://www.roboti.us/license.html) with the computer id
 
 <img src="https://i.imgur.com/ukS2CTR.png" width=500> 
 
