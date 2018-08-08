@@ -90,20 +90,6 @@ libgle3 python-dev libgl1-mesa-dev libgl1-mesa-glx libosmesa6-dev python3-pip py
 libglew-dev patchelf
 ```
 
-### Install GCC-7
-```bash
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-sudo apt install g++-7 -y
-```
-
-### Setup `alias` in `~/.bashrc`
-```bash
-alias gcc=‘gcc-7’
-alias cc=‘gcc-7'
-alias g++=‘g++-7’
-```
-
 ### Test `mujoco-py`
 ```python
 $ python3
