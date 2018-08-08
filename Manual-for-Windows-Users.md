@@ -45,13 +45,13 @@ pip install tensorboardX
     - https://developer.nvidia.com/rdp/cudnn-archive
 #### Download and install pytorch for gpu
 ```
-pip install http://download.pytorch.org/whl/cu90/torch-0.4.1-cp36-cp36m-win_amd64.whl 
+pip install http://download.pytorch.org/whl/cu90/torch-0.4.0-cp36-cp36m-win_amd64.whl 
 pip install torchvision
 ```
 
 ### 1.4.2. Install pytorch for CPU users
 ```
-pip install http://download.pytorch.org/whl/cpu/torch-0.4.1-cp36-cp36m-win_amd64.whl 
+pip install http://download.pytorch.org/whl/cpu/torch-0.4.0-cp36-cp36m-win_amd64.whl 
 pip install torchvision
 ```
 
