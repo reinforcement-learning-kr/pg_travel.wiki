@@ -75,7 +75,6 @@ cd $HOME/.mujoco/mjpro150/bin
 ```bash
 $ git clone https://github.com/openai/mujoco-py.git
 $ cd mujoco-py
-$ pip3 install -r requirements.txt
 $ python3 setup.py install
 ```
 
