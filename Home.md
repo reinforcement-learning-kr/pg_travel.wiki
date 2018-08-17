@@ -1,1 +1,2 @@
-Welcome to the pg_travel wiki!
+Welcome to the PG travelers' wiki page!
+Contains the installation manuals
