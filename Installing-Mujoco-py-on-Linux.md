@@ -90,4 +90,4 @@ It's helpful references for me to make shared folder in virtualbox.
 - https://askubuntu.com/questions/161759/how-to-access-a-shared-folder-in-virtualbox
 - https://extrememanual.net/10063
 ### For shared folder permission 
-`$ sudo gpasswd -a [사용자명] vboxsf`
+`$ sudo gpasswd -a [user_name] vboxsf`
