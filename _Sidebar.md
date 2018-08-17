@@ -1,5 +1,5 @@
 * Mujoco
-    * [Manual - Linux](https://github.com/reinforcement-learning-kr/pg_travel/wiki/Installation-MuJoCo-in-Linux)
+    * [Installation - Linux](https://github.com/reinforcement-learning-kr/pg_travel/wiki/Installing-Mujoco-py-on-Linux)
 * Unity
-    * [Manual - Linux](https://github.com/reinforcement-learning-kr/pg_travel/wiki/Manual-for-Linux-Users)
-    * [Manual - Windows](https://github.com/reinforcement-learning-kr/pg_travel/wiki/Manual-for-Windows-Users)
+    * [Installation - Linux](https://github.com/reinforcement-learning-kr/pg_travel/wiki/Installing-Unity-ml-agents-on-Linux)
+    * [Installation - Windows](https://github.com/reinforcement-learning-kr/pg_travel/wiki/Installing-Unity-ml-agents-on-Windows)
