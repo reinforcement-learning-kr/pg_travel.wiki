@@ -16,7 +16,7 @@ $ virtualenv pgtravel -p python3.6
 $ source pgtravel/bin/activate
 ```
 
-### 2. Clone Unity ml-agent repository and install it.
+### 2. Clone Unity ml-agent repository and install it
 ```
 $ git clone https://github.com/Unity-Technologies/ml-agents
 $ cd ml-agents/python
