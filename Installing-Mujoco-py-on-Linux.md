@@ -78,10 +78,11 @@ pip3 install torchvision
 ```
 
 ### 7. Clone pg_travel repository and install the prerequisite
-Note that the prerequisites other than tensorboardX are installed when installing Unity ml-agents
+
 ```
 $ git clone https://github.com/reinforcement-learning-kr/pg_travel
 $ pip install tensorboardX
+$ pip install tensorflow
 ```
 
 ### TMI (Too Much Information)
